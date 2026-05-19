@@ -42,7 +42,7 @@
 3. **Mirror JD language** — If the JD says "experimentation programme", use that phrase (if accurate). If it says "growth loops", use that framing.
 4. **Keywords in Skills section** — Extract the top 8-12 keywords from the JD and include them in Skills (only where genuinely applicable).
 5. **Reframe, don't lie** — Use the reframing guide from `context/preparation_guide.md` to translate performance marketing bullets into growth/product language where accurate.
-6. **Quantify everything** — Every bullet should have a number. "$23M revenue", "50% reduction in CPA", "30% margin growth YoY".
+6. **Quantify everything** — Every bullet should have a number. e.g. "$15M revenue", "40% reduction in CPA", "25% margin growth YoY".
 7. **Lead with impact** — Start each bullet with the result, then the action. "Achieved X by doing Y" not "Did Y which led to X".
 
 ## ATS Keywords to Include (when relevant)

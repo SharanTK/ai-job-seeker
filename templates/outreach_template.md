@@ -44,7 +44,7 @@ Fill in `[brackets]` with your specifics. The key principle: lead with what you 
 ### Follow-up Message — Day 2-3 After Connection Accepted (under 150 words)
 
 **For a potential referrer:**
-> Thanks for connecting, [Name]. I've been leading [function] at [Your company] for the past [X] years — [2-3 concrete credibility signals, e.g. "managed UK and Germany markets, drove 30% margin growth, recently started building AI workflows into the team"].
+> Thanks for connecting, [Name]. I've been leading [function] at [Your company] for the past [X] years — [2-3 concrete credibility signals, e.g. "managed APAC and EMEA markets, drove 25% revenue growth, recently built AI workflows into the team"].
 >
 > I noticed [Company] is hiring for [role]. I think my experience in [relevant skill] could be a strong fit. Would you be open to a quick 15-min chat? Happy to share my resume if helpful — no pressure at all.
 
