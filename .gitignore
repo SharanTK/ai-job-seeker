@@ -1,0 +1,18 @@
+# Personal data — never committed
+personal/
+config.md
+master_resume/resume.md
+.env
+
+# Application data
+jobs/digest/*.md
+jobs/pipeline/*/
+
+# System
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
